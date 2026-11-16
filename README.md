@@ -1,15 +1,15 @@
 # Beansprout v1: tattoo portfolio site
 
-**Status: the current live site at [beansprout.ink](https://beansprout.ink), due to be
-replaced.** Version 2 is in development in [Beanstalk](https://github.com/gfnnn/Beanstalk).
-This repo will be retired after the switch-over.
+**Status: retired.** Replaced on 15 November 2026 by version 2,
+[Beanstalk](https://github.com/gfnnn/Beanstalk), which is now live at
+[beansprout.ink](https://beansprout.ink). This repo is kept as a record of version 1.
 
 **An unpaid personal project** for Roxy, a self-employed tattoo artist in Winchester.
 
 ## What it is
 
-A small static site: a home page, a tattoo gallery with a zoomable lightbox, and an
-aftercare guide. Bookings are handled through Instagram and Facebook messages. It's
+A small static site with a home page, a tattoo gallery with a zoomable lightbox, and an
+aftercare guide. Bookings were handled through Instagram and Facebook messages. It was
 hosted free on GitHub Pages.
 
 **Built with:** HTML, CSS and JavaScript (no framework, no build step), self-hosted
@@ -17,10 +17,11 @@ Lora and Poppins fonts.
 
 ## How it was built
 
-This site is AI-assisted. I built the first version in early 2025 with help from AI
-tools. The May 2026 review fixes (accessibility, HTML structure, gallery load speed and
-the homepage redesign) were made with Claude, Anthropic's AI coding assistant, and
-those commits are co-authored with it.
+I built the first version in February 2025 with ChatGPT. Roxy and I gave it the
+direction and short prompts, ChatGPT wrote the HTML and CSS, and I read and tested every
+line before it went live. The May 2026 review fixes (accessibility, HTML structure,
+gallery load speed and the homepage redesign) were made with Claude, Anthropic's AI
+coding assistant, and those commits are co-authored with it.
 
 ## Run it locally
 
